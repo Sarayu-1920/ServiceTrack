@@ -1,4 +1,3 @@
-````markdown
 # ServiceTrack: Job Tracking & Customer Visit Analytics Pipeline
 
 A Databricks Lakehouse pipeline built on the Medallion architecture (Bronze → Silver → Gold) that processes service center job data and produces business-ready analytics using SQL.
@@ -32,7 +31,7 @@ See `docs/architecture/servicetrack_architecture.png` for the complete pipeline 
 - Business-focused analytical queries and insights
 
 ## Folder Structure
-
+````
 ServiceTrack/
 │   .gitignore
 │   README.md
@@ -78,6 +77,7 @@ ServiceTrack/
         ├── 04_case_cte_subqueries.sql
         ├── 05_window_functions.sql
         └── 06_business_insights.sql
+`````
 
 ## Pipeline Layers
 
@@ -147,4 +147,4 @@ SQL notebooks demonstrate:
 **Sarayu**  
 Data Engineering Intern 
 Celebal Technologies
-````
+
